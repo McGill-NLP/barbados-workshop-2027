@@ -1,6 +1,6 @@
 first_name,last_name,affiliation,url,is_organizer
 Timothy,Lillicrap,DeepMind,https://contrastiveconvergence.net/~timothylillicrap/index.php,1
-Siva,Reddy,Mila/McGill/ServiceNow Research,https://sivareddy.in,1
+Siva,Reddy,Mila/McGill/Mistral,https://sivareddy.in,1
 Denis,Therien,McGill/ServiceNow Research,https://www.cs.mcgill.ca/~denis/,1
 Simon,Anderson,University of West Indies,https://uwi.edu/caihr/faculty/pg-simon.php,0
 Sanjeev,Arora,Princeton,https://www.cs.princeton.edu/~arora/,0
@@ -26,3 +26,4 @@ Laurent,Charlin,Mila/HEC Montréal,https://www.cs.toronto.edu/~lcharlin/,0
 Alán,Aspuru-Guzik,University of Toronto/Vector,https://www.matter.toronto.edu/basic-content-page/about-alan,0
 Varinia,Bernales,University of Toronto,https://bernales.matter.toronto.edu,0
 Perouz,Taslakian,ServiceNow Research,https://perouz.github.io,0
+Sheng,Zha,Amazon,https://szha.ai,0

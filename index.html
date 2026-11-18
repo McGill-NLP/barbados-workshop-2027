@@ -1,331 +1,253 @@
-<!DOCTYPE html>
-<html lang="en-US">
-    <head>
-        <meta charset="UTF-8" />
-        <title>Barbados Workshop 2026</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#388cd5" />
-        <link rel="stylesheet" href="assets/style.css" />
-        <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=9046d6025ad442bfe95151e736f675c26ff5b123" />
-        <script src="jquery-3.7.1.min.js"></script>
-        <script>
-            $(function () {
-                $("#includedContent").load("participant.html");
-            });
-        </script>
-    </head>
-    <body>
-        <header>
-            <h1>Bellairs Invitational Workshop on AI for Science</h1>
-            <h2>13 March 2026 -- 20 March 2026 </h2>
-            <a href="#program">Program</a>
-            <a href="#reading">Reading</a>
-            <a href="#participants">Participants</a>
-            <a href="#venue">Venue</a>
-            <a href="#travel">Travel</a>
-        </header>
-        <main>
-            <p>
-                Propelled by the success of deep learning, artificial intelligence (AI) is poised to transform science. Science strives to discover theories that predict the outcome of experiments and allow us to control the future. In harmony with these goals, deep learning is driving a revolution in how we build predictive and decision-making models, creating obvious potential to alter and accelerate scientific discovery.
-            </p>
-            <p>
-                Historically, scientific theories have needed to be simple and compact enough to be written down and understood. This is changing as we explore the idea that scientific theories can be embodied in the weights of massive neural networks: our best theory for protein folding now lives in millions of parameters of a transformer network, largely inscrutable to humans. Hot on the heels of proteomics, deep learning is poised to transform many fields of science and mathematics. 
-            </p>
-            <p>
-                The workshop will bring together leaders in deep learning with top scientists and mathematicians in their respective domains to understand advances in the physical sciences and mathematics driven by deep learning, such as protein folding, chemistry, quantum physics, geometry, and theorem proving. We will examine methodologies for embedding physical and mathematical intuitions into neural network architectures and algorithms: What are the best ways to build inductive biases into networks? Finally, we’ll examine the potential of large language models to help us summarize, synthesize and analyze the scientific literature itself.
-            </p>
-
-            <h2 id="questions">Questions for Thought</h2>
-            <p>
-                This workshop is not just about showcasing tools, but about asking what happens to science itself when AI systems
-                become central to how we model, predict, and explain the world.
-            </p>
-            
-            <ol>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2c5282">
+  <meta name="description" content="Bellairs Invitational Workshop on AI for Science at McGill University's Bellairs Research Institute, Barbados.">
+  <title>Bellairs Invitational Workshop on AI for Science</title>
+  <link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="site-name" href="#top" aria-label="Bellairs Workshop, back to top">Bellairs Workshop</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#program">Schedule</a><a href="#participants">Participants</a><a href="#organizers">Organizers</a><a href="#venue">Venue</a><a href="#travel">Travel</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="workshop-title">
+      <div class="container hero-inner">
+        <p class="workshop-label">Bellairs Invitational Workshop</p>
+        <h1 id="workshop-title">AI for Science</h1>
+        <p class="hero-location">Bellairs Research Institute · Holetown, Barbados</p>
+        <p class="hero-date"><time datetime="2027-03-12">March 12</time>–<time datetime="2027-03-19">19, 2027</time></p>
+        <div class="hero-links"><a href="#program">Workshop schedule</a><a href="#participants">Participants</a></div>
+      </div>
+    </section>
+    <section id="about" class="section tint">
+      <div class="container">
+        <h2>About the Workshop</h2>
+        <div class="overview">
+          <div class="overview-copy">
+            <p>AI is transforming science at a pace that demands we reconvene. Specialised neural network models have matured to run accurate simulations of atoms, chemicals and materials tens of thousands of times faster than traditional methods. Meanwhile, general-purpose language models are being made agentic, capable of executing full scientific workflows. Progress in AI for mathematics and machine learning is especially rapid: when the critical work is done on a computer, and results can be verified by formal tools like Lean, the feedback loop tightens dramatically.</p>
+            <p>Yet urgent challenges are emerging alongside these advances. The bottleneck in science increasingly lies in collecting real-world data that no existing model can predict. How do we focus AI and compute on asking the most important questions, when experiments are expensive in time and money? At the same time, the proliferation of AI-generated papers strains peer review, and as models race ahead to propose new theories, we risk losing the human understanding that makes science meaningful.</p>
+            <p>This second workshop will bring together researchers at the frontier of AI-driven science to take stock of rapid progress, confront these growing challenges, and chart a course for what comes next, ensuring humans retain agency over the science being produced.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="questions" class="section">
+      <div class="container">
+        <h2>Questions for Thought</h2>
+        <p class="section-intro">What happens to science when AI becomes central to how we model, predict, and explain the world?</p>
+<ol class="question-list">
                 <li>
-                <strong>Where will scientific paradigms live in the age of AI?</strong><br>
+                <strong>Where will scientific paradigms live in the age of AI?</strong>
                 As knowledge moves from textbooks and equations into simulations and large models, is this a genuine paradigm
                 shift or just a new storage medium?
                 </li>
-            
+
                 <li>
-                <strong>What role should human understanding and agency play in AI-driven science?</strong><br>
+                <strong>What role should human understanding and agency play in AI-driven science?</strong>
                 If we can use models we don't fully understand, what kinds of understanding do we still demand from scientists
                 and trainees?
                 </li>
-            
+
                 <li>
-                <strong>Omni-models or domain specialists?</strong><br>
+                <strong>Omni-models or domain specialists?</strong>
                 Is the future "one model to rule them all" across domains, or a collection of highly
                 specialized models, and what are the trade-offs?
                 </li>
-            
+
                 <li>
-                <strong>Is there an emerging playbook for AI-for-Science?</strong><br>
-                Are we converging on a standard recipe, accurate but slow simulators, amortized surrogates, differentiable
-                pipelines, and how do we know when these surrogates truly generalize?
+                <strong>Is there an emerging playbook for AI-for-Science?</strong>
+                Are we converging on a standard recipe—accurate but slow simulators, amortized surrogates, and differentiable
+                pipelines? How do we know when these surrogates truly generalize?
                 </li>
-            
+
                 <li>
-                <strong>Can AI grapple with open-ended discovery?</strong><br>
+                <strong>Can AI grapple with open-ended discovery?</strong>
                 Beyond supervised prediction, to what extent can current or near-future systems generate meaningful hypotheses,
                 concepts, and research directions?
                 </li>
-            
+
                 <li>
-                <strong>What tools do we have, and what tools are missing?</strong><br>
+                <strong>What tools do we have, and what tools are missing?</strong>
                 Which existing AI/ML capabilities are already reshaping scientific practice, and what critical tools (for
                 uncertainty, causality, interpretability, or interfaces) are still absent?
                 </li>
             </ol>
-              
-            <h2 id="program">Scientific Program</h2>
-            <p>Bellairs is reserved for our group from March 13 to March 20.</p>
-            <p>The ten formal sessions will take place from Sunday through Thursday, with each day consisting of:</p>
-            <ul>
-                <li>A morning session (9:30am-noon).</li>
-                <li>An evening session (7:30pm-9pm).</li>
-                <li>The rest of the time will be left open for discussions and collaborations.</li>
-            </ul>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Day</th>
-                        <th>Time</th>
-                        <th>Topic</th>
-                        <th>Leads</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td rowspan="2">Sunday</td>
-                        <td>morning</td>
-                        <td>Introduction, what we want the week to be</td>
-                        <td>Neil, Tim</td>
-                    </tr>
-                    <tr>
-                        <td>evening</td>
-                        <td>AI and Neuroscience</td>
-                        <td>Tim</td>
-                    </tr>
-                    <tr>
-                        <td rowspan="2">Monday</td>
-                        <td>morning</td>
-                        <td>AI and Mathematics</td>
-                        <td>Sanjeev, Siva</td>
-                    </tr>
-                    <tr>
-                        <td>evening</td>
-                        <td>The AI Co-worker and Assistant</td>
-                        <td>Chris, Laurent, He</td>
-                    </tr>
-                    <tr>
-                        <td rowspan="2">Tuesday</td>
-                        <td>morning</td>
-                        <td>AI and Scientific Discovery</td>
-                        <td>Roberta, Larry</td>
-                    </tr>
-                    <tr>
-                        <td>evening</td>
-                        <td>AI and Experiment Design &amp; Inverse Problems</td>
-                        <td>Yisong</td>
-                    </tr>
-                    <tr>
-                        <td rowspan="2">Wednesday</td>
-                        <td>morning</td>
-                        <td>AI and Materials Science</td>
-                        <td>Santiago, Alannah</td>
-                    </tr>
-                    <tr>
-                        <td>evening</td>
-                        <td>AI and Chemistry</td>
-                        <td>Alan</td>
-                    </tr>
-                    <tr>
-                        <td rowspan="2">Thursday</td>
-                        <td>morning</td>
-                        <td>Group discussion, possible next steps</td>
-                        <td>Siva, Tim (and everyone)</td>
-                    </tr>
-                    <tr>
-                        <td>evening</td>
-                        <td>AI and DNA Engineering</td>
-                        <td>Diego</td>
-                    </tr>
-                </tbody>
+      </div>
+    </section>
+    <section id="program" class="section tint">
+      <div class="container">
+        <h2>Scientific Program</h2>
+        <p class="section-intro">The program will be announced here. Session topics, times, and leads below are placeholders.</p>
+        <div class="schedule-wrapper">
+            <table class="weekly-schedule" role="table">
+              <caption class="sr-only">Placeholder scientific program. Days, topics, times, and session leads are to be confirmed.</caption>
+              <colgroup><col class="day-column"><col class="session-column"><col class="session-column"></colgroup>
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th scope="col" role="columnheader">Day</th>
+                  <th id="period-morning" scope="col" role="columnheader">Morning<span class="column-time">Time to be announced</span></th>
+                  <th id="period-evening" scope="col" role="columnheader">Evening<span class="column-time">Time to be announced</span></th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th id="day-1" scope="row" role="rowheader">Day 1</th>
+                  <td role="cell" headers="day-1 period-morning">
+                    <span class="mobile-period" aria-hidden="true">Morning <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 01 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                  <td role="cell" headers="day-1 period-evening">
+                    <span class="mobile-period" aria-hidden="true">Evening <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 02 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th id="day-2" scope="row" role="rowheader">Day 2</th>
+                  <td role="cell" headers="day-2 period-morning">
+                    <span class="mobile-period" aria-hidden="true">Morning <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 03 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                  <td role="cell" headers="day-2 period-evening">
+                    <span class="mobile-period" aria-hidden="true">Evening <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 04 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th id="day-3" scope="row" role="rowheader">Day 3</th>
+                  <td role="cell" headers="day-3 period-morning">
+                    <span class="mobile-period" aria-hidden="true">Morning <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 05 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                  <td role="cell" headers="day-3 period-evening">
+                    <span class="mobile-period" aria-hidden="true">Evening <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 06 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th id="day-4" scope="row" role="rowheader">Day 4</th>
+                  <td role="cell" headers="day-4 period-morning">
+                    <span class="mobile-period" aria-hidden="true">Morning <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 07 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                  <td role="cell" headers="day-4 period-evening">
+                    <span class="mobile-period" aria-hidden="true">Evening <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 08 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th id="day-5" scope="row" role="rowheader">Day 5</th>
+                  <td role="cell" headers="day-5 period-morning">
+                    <span class="mobile-period" aria-hidden="true">Morning <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 09 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                  <td role="cell" headers="day-5 period-evening">
+                    <span class="mobile-period" aria-hidden="true">Evening <span>· Time to be announced</span></span>
+                    <span class="session-title">Session 10 · Topic to be announced</span>
+                    <span class="session-hosts"><span class="hosts-label">Led by</span> To be confirmed</span>
+                  </td>
+                </tr>
+              </tbody>
             </table>
+        </div>
 
-            <!-- <google-sheets-html-origin>
-<table dir="ltr" style="table-layout: fixed; font-size: 10pt; width: 0px; border-collapse: collapse; border: none;" border="1" cellspacing="0" cellpadding="0" data-sheets-root="1">
-<thead>
-<tr style="height: 20px;">
-<th style="height: 20px;">Day</th>
-<th style="height: 20px;">Time</th>
-<th style="height: 20px;">Topic</th>
-<th style="height: 20px;">Leads</th>
-</tr>
-</thead>
-<colgroup> <col width="77" /> <col width="132" /> <col width="200" /> <col width="200" /> </colgroup>
-<tbody>
-<tr style="height: 49px;">
-<td style="height: 69px;" colspan="1" rowspan="2">
-<div>1</div>
-</td>
-<td style="height: 49px;">9:30am&minus;noon</td>
-<td style="height: 49px;">
-<p>Overview, Social biases in LLMs, Bias mitigation, Jailbreaking</p>
-</td>
-<td style="height: 49px;">
-<p>Siva Reddy</p>
-</td>
-</tr>
-<tr style="height: 20px;">
-<td style="height: 20px;">7:30pm&minus;9pm</td>
-<td style="height: 20px;">Alignment</td>
-<td style="height: 20px;">Maja Trębacz</td>
-</tr>
-<tr style="height: 39px;">
-<td style="height: 78px;" colspan="1" rowspan="2">
-<div>2</div>
-</td>
-<td style="height: 39px;">9:30am&minus;noon</td>
-<td style="height: 39px;">Uncertainty Communication</td>
-<td style="height: 39px;">Sylvie Delacroix, Neil Lawrence<br /><br /></td>
-</tr>
-<tr style="height: 39px;">
-<td style="height: 39px;">7:30pm&minus;9pm</td>
-<td style="height: 39px;">Explainability, Interpretability, Trust</td>
-<td style="height: 39px;">Ana Marasović</td>
-</tr>
-<tr style="height: 39px;">
-<td style="height: 59px;" colspan="1" rowspan="2">
-<div>3</div>
-</td>
-<td style="height: 39px;">9:30am&minus;noon</td>
-<td style="height: 39px;">Watermarking, Responsible Deployment</td>
-<td style="height: 39px;">Boaz Barak, Rich Zemel</td>
-</tr>
-<tr style="height: 20px;">
-<td style="height: 20px;">7:30pm&minus;9pm</td>
-<td style="height: 20px;">Privacy, Security</td>
-<td style="height: 20px;">Nicolas Papernot</td>
-</tr>
-<tr style="height: 39px;">
-<td style="height: 78px;" colspan="1" rowspan="2">
-<div>4</div>
-</td>
-<td style="height: 39px;">9:30am&minus;noon</td>
-<td style="height: 39px;">Normativity, Human Evolution and LLMs</td>
-<td style="height: 39px;">Gillian Hadfield</td>
-</tr>
-<tr style="height: 39px;">
-<td style="height: 39px;">7:30pm&minus;9pm</td>
-<td style="height: 39px;">Data Governance</td>
-<td style="height: 39px;">Leandro Von Werra, Harm de Vries</td>
-</tr>
-<tr style="height: 20px;">
-<td style="height: 40.8438px;" colspan="1" rowspan="2">
-<div>5</div>
-</td>
-<td style="height: 20px;">9:30am&minus;noon</td>
-<td style="height: 20px;">Policy, Miscellaneous</td>
-<td style="height: 20px;">Jess Montgomery</td>
-</tr>
-<tr style="height: 20.8438px;">
-<td style="height: 20.8438px;">7:30pm&minus;9pm</td>
-<td style="height: 20.8438px;">Conclusion, Outcomes</td>
-<td style="height: 20.8438px;">Siva Reddy</td>
-</tr>
-</tbody>
-</table></google-sheets-html-origin>
-            <h2 id="reading">Background Reading</h2>
-            <p>Participants are encouraged to consult the following references in advance of the workshop:</p>
-            <ul>
-                <li><a href="https://arxiv.org/abs/2109.13916">Unsolved Problems in ML Safety</a></li>
-                <li><a href="https://arxiv.org/abs/2307.15043">Universal and Transferable Adversarial Attacks on Aligned Language Models</a></li>
-                <li><a href="https://aclanthology.org/2021.acl-long.416">StereoSet: Measuring stereotypical bias in pretrained language models</a></li>
-                <li><a href="https://arxiv.org/abs/2212.08073">Constitutional AI: Harmlessness from AI Feedback</a></li>
-                <li><a href="https://arxiv.org/abs/2204.05862">Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback</a></li>
-                <li><a href="https://arxiv.org/abs/2112.00861">A General Language Assistant as a Laboratory for Alignment</a></li>
-                <li><a href="https://arxiv.org/abs/2307.02483">Jailbroken: How Does LLM Safety Training Fail?</a></li>
-                <li><a href="https://aclanthology.org/2022.acl-long.132">An Empirical Survey of the Effectiveness of Debiasing Techniques for Pre-trained Language Models</a></li>
-                <li><a href="https://arxiv.org/abs/2310.03693">Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!</a></li>
-                <li><a href="https://arxiv.org/abs/1606.06565">Concrete Problems in AI Safety</a></li>
-                <li><a href="https://arxiv.org/abs/2203.02155">Training language models to follow instructions with human feedback</a></li>
-                <li><a href="https://aclanthology.org/2022.emnlp-main.225">Red Teaming Language Models with Language Models</a></li>
-                <li><a href="https://arxiv.org/abs/2401.05566">Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training</a></li>
-            </ul>
-            </ul> -->
-            <h2 id="participants">Participants</h2>
-            <div id="includedContent"></div>
-            <h2 id="venue">Venue</h2>
+      </div>
+    </section>
+    <section id="participants" class="section">
+      <div class="container">
+        <h2>Participants</h2>
+        <p class="section-intro">Participants will be announced here. These entries are placeholders.</p>
+<!-- participants:start -->
+<ul class="people">
+<li><span class="portrait-placeholder" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="17" r="8"/><path d="M9 42v-4a15 15 0 0 1 30 0v4"/></svg></span><span class="placeholder-name">Participant 01</span><span class="placeholder-affiliation">Affiliation to be announced</span></li>
+<li><span class="portrait-placeholder" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="17" r="8"/><path d="M9 42v-4a15 15 0 0 1 30 0v4"/></svg></span><span class="placeholder-name">Participant 02</span><span class="placeholder-affiliation">Affiliation to be announced</span></li>
+<li><span class="portrait-placeholder" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="17" r="8"/><path d="M9 42v-4a15 15 0 0 1 30 0v4"/></svg></span><span class="placeholder-name">Participant 03</span><span class="placeholder-affiliation">Affiliation to be announced</span></li>
+<li><span class="portrait-placeholder" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="17" r="8"/><path d="M9 42v-4a15 15 0 0 1 30 0v4"/></svg></span><span class="placeholder-name">Participant 04</span><span class="placeholder-affiliation">Affiliation to be announced</span></li>
+<li><span class="portrait-placeholder" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="17" r="8"/><path d="M9 42v-4a15 15 0 0 1 30 0v4"/></svg></span><span class="placeholder-name">Participant 05</span><span class="placeholder-affiliation">Affiliation to be announced</span></li>
+</ul>
+<!-- participants:end -->
+      </div>
+    </section>
+    <section id="organizers" class="section tint">
+      <div class="container">
+        <h2>Workshop Organizers</h2>
+<!-- organizers:start -->
+<ul class="people organizers">
+<li><a href="https://contrastiveconvergence.net/~timothylillicrap/index.php" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" width="264" height="264" alt="Timothy Lillicrap" src="assets/participant/timothy_lillicrap.png" />Timothy Lillicrap</a>(DeepMind)</li>
+<li><a href="https://sivareddy.in" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" width="264" height="264" alt="Siva Reddy" src="assets/participant/siva_reddy.jpg" />Siva Reddy</a>(Mila/McGill/Mistral)</li>
+<li><a href="https://www.cs.mcgill.ca/~denis/" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" width="264" height="264" alt="Denis Therien" src="assets/participant/denis_therien.jpg" />Denis Therien</a>(McGill/ServiceNow Research)</li>
+</ul>
+<!-- organizers:end -->
+      </div>
+    </section>
+    <section id="venue" class="section">
+      <div class="container">
+        <h2>Venue</h2>
+        <div class="venue-grid">
+          <div class="prose">
             <p>The workshop will be held at the <a href="https://www.mcgill.ca/bellairs/">Bellairs Research Institute</a> of McGill University, Holetown, St. James, Barbados.</p>
-            <p>For accommodation pricing, see <a href="https://www.mcgill.ca/bellairs/facilities/accommodation">the official page</a>.</p>
-            <p>Contact</p>
-            <ul>
-                <li>Email: <a href="mailto:denis.therien@mcgill.ca">denis.therien@mcgill.ca</a></li>
-            </ul>
-            <h3>The Most Important House Rules</h3>
-            <p>Kitchen and Food</p>
-            <ul>
-                <li>Breakfast is eaten together Saturday-Friday at Bellairs.</li>
-                <li>Lunch may be purchased from a grocery store or nearby restaurants.</li>
-                <li>Dinner is eaten together Sunday-Thursday at Bellairs.</li>
-                <li>We can make coffee and tea in the kitchen any time we want.</li>
-                <li>Please leave the kitchen clean.</li>
-                <li>There is a guest fridge in the kitchen where we can keep our own private food. Please label your food and remove any left over when you depart.</li>
-            </ul>
-            <p>Showers and Sand</p>
-            <ul>
-                <li>
-                    Sand in the shower drains can cause enormous blockage problems. Please be sure to rinse off the sand from your feet before entering your rooms. There are water taps outside both blocks of rooms for this purpose.
-                </li>
-            </ul>
-            <p>Locked Doors and Valuables</p>
-            <ul>
-                <li>Barbados is a rather safe country in general but normal precautions when travelling should be taken for your money and valuables.</li>
-            </ul>
-            <p>Telephone</p>
-            <ul>
-                <li>Telephones and computers are available in the main office (sort of).</li>
-            </ul>
-            <h3>Bellairs Survival Hints</h3>
-            <p>Food and Snacks</p>
-            <ul>
-                <li>We will have a cook and the food is great and includes vegetarian and vegan options but if you need anything special please bring it along. There will be a fridge where we can keep our private food items.</li>
-                <li>The coffee there is of the instant variety. If you wish to bring your own coffee you may do so.</li>
-                <li>
-                    Vegetarians may want to bring their favorite non-perishables, however it is not necessary since there is already a diverse selection at the local supermarket. There is also good vegetarian roti in several places near
-                    Bellairs.
-                </li>
-            </ul>
-            <p>Beach, Sun, Snorkeling, and SCUBA diving</p>
-            <ul>
-                <li>Bellairs is situated on one of the best beaches in Barbados, so don't forget your bathing suit (and skin protection) for swims before breakfast and in between work sessions.</li>
-                <li>
-                    There is also good snorkeling right in front of Bellairs so if you have a mask and fins bring them along too. In fact, if you SCUBA dive bring your gear. There is diving right there as well and air tanks at Bellairs cost
-                    only about US$12.00 per tank!
-                </li>
-            </ul>
-            <p>Mosquitos</p>
-            <ul>
-                <li>Depending on the weather conditions and other factors, we may get some mosquitoes. You should bring some bug repellant just in case.</li>
-            </ul>
-            <h2 id="travel">Travel</h2>
-            <h3>Flying in</h3>
-            <p>Please see the <a href="https://www.visitbarbados.org/covid-19-travel-guidelines-2022">Barbados Official Travel Protocols</a> for the rules that are currently in place on the island.</p>
-            <p>
-                As of January 10, 2023, that site said "Effective midnight, Thursday September 22, 2022, Barbados will discontinue all COVID-19 related travel protocols. Therefore, there will be no testing requirements for entering Barbados
-                whether you are vaccinated or unvaccinated."
-            </p>
-            <p>Details for travel from the airport will be provided by email.</p>
-            <iframe src="https://maps.google.com/maps?q=mcgill+bellairs+holetown&t=&z=13&ie=UTF8&iwloc=&output=embed" frameborder="0" style="border: 0; width: 100%; height: 50vh;" allowfullscreen></iframe>
-            <h3>Map of Bellairs</h3>
-            <center>
-                <img src="assets/bellairs-map.png" style="max-height: 90vh;" />
-            </center>
-            <p style="margin: 3rem 0 1rem; text-align: center;">For questions please contact <a href="mailto:denis.therien@mcgill.ca">denis.therien@mcgill.ca</a></p> 
-        </main>
-    </body>
+            <p>For accommodation pricing, see <a href="https://www.mcgill.ca/bellairs/facilities/accommodation">the official accommodation page</a>.</p>
+            <p>Breakfast and dinner are shared at Bellairs, with time between sessions for informal discussions and collaborations.</p>
+            <details class="practical"><summary>House rules &amp; practical information</summary><div class="practical-body">
+              <h3>Meals &amp; kitchen</h3>
+              <ul>
+                <li>Breakfast is shared at Bellairs Saturday–Friday, and dinner Sunday–Thursday.</li>
+                <li>Lunch can be purchased from nearby restaurants or grocery stores.</li>
+                <li>Vegetarian and vegan options are available. Bring any food needed for special dietary requirements.</li>
+                <li>Coffee and tea can be made in the kitchen. The coffee provided is instant; you are welcome to bring your own.</li>
+                <li>Please leave the kitchen clean. Label personal food in the guest fridge and remove it before departure.</li>
+              </ul>
+              <h3>Beach &amp; sand</h3>
+              <ul>
+                <li>Bring a bathing suit and sun protection for swims between sessions.</li>
+                <li>Rinse sand from your feet at the outdoor taps before entering your room to help keep shower drains clear.</li>
+                <li>Bring a mask and fins if you plan to snorkel. Ask Bellairs about current diving arrangements and equipment availability.</li>
+              </ul>
+              <h3>Other essentials</h3>
+              <ul>
+                <li>Bring insect repellent in case of mosquitoes.</li>
+                <li>Take normal precautions with money and valuables.</li>
+              </ul>
+            </div></details>
+          </div>
+          <figure class="venue-map"><a href="assets/bellairs-map.png"><img src="assets/bellairs-map.png" alt="Map of the Bellairs Research Institute grounds" width="1234" height="1652" loading="lazy" decoding="async"></a><figcaption>Map of Bellairs · Select to view full size</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section id="travel" class="section tint">
+      <div class="container">
+        <h2>Travel</h2>
+        <div class="travel-content">
+        <h3>Getting to Bellairs</h3>
+        <p>Details for travel from the airport will be provided by email. Please confirm current entry requirements before travelling.</p>
+        <p><a href="https://maps.google.com/?q=mcgill+bellairs+holetown">View Bellairs Research Institute on Google Maps</a></p>
+        <h3>Contact</h3>
+        <p>For questions, please contact <a href="mailto:denis.therien@mcgill.ca">denis.therien@mcgill.ca</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container">
+    <p>Bellairs Invitational Workshop on AI for Science</p>
+    <p class="back-to-top"><a href="#top">Back to top</a></p>
+  </footer>
+</body>
 </html>
