@@ -1,29 +1,26 @@
-first_name,last_name,affiliation,url,is_organizer
-Timothy,Lillicrap,DeepMind,https://contrastiveconvergence.net/~timothylillicrap/index.php,1
-Siva,Reddy,Mila/McGill/Mistral,https://sivareddy.in,1
-Denis,Therien,McGill/ServiceNow Research,https://www.cs.mcgill.ca/~denis/,1
-Simon,Anderson,University of West Indies,https://uwi.edu/caihr/faculty/pg-simon.php,0
-Sanjeev,Arora,Princeton,https://www.cs.princeton.edu/~arora/,0
-Parishad,BehnamGhader,Mila/McGill,https://parishadbehnam.github.io,0
-Georgia,Channing,Oxford/HuggingFace,https://scholar.google.com/citations?user=snwWSmIAAAAJ&hl=en,0
-Nicolas,Chapados,ServiceNow Research,https://www.servicenow.com/research/author/nicolas-chapados.html,0
-Diego,DiBernardo,Telethon Institute of Genetics and Medicine,https://dibernardo.tigem.it,0
-Alannah,Hallas,University of British Columbia,https://qmi.ubc.ca/team-member/alannah-hallas/,0
-He,He,NYU,https://hhexiy.github.io,0
-Arushi,Jain,Mila/McGill,https://arushijain94.github.io,0
-Hugo,Larochelle,Mila,https://mila.quebec/en/directory/hugo-larochelle,0
-Neil,Lawrence,Cambridge,https://inverseprobability.com,0
-Santiago,Miret,Lila Sciences,https://scholar.google.com/citations?user=ZV1wVzYAAAAJ&hl=en,0
-Jessica,Montgomery,Cambridge,https://mlatcl.github.io/people/jessica-montgomery.html,0
-Chris,Pal,Mila/Polytechnique Montréal/ServiceNow Research,https://sites.google.com/view/christopher-pal,0
-Doina,Precup,Mila/McGill/Deepmind,https://rl.cs.mcgill.ca/people/doina-precup/,0
-Roberta,Raileanu,Deepmind/UCL,https://rraileanu.github.io,0
-Yisong,Yue,Caltech,https://www.yisongyue.com,0
-Larry,Zitnick,FAIR,http://larryzitnick.org,0
-Christopher,Manning,Stanford,https://nlp.stanford.edu/~manning/,0
-Olga,Troyanskaya,Princeton/Flatiron Institute,https://engineering.princeton.edu/faculty/olga-troyanskaya,0
-Laurent,Charlin,Mila/HEC Montréal,https://www.cs.toronto.edu/~lcharlin/,0
-Alán,Aspuru-Guzik,University of Toronto/Vector,https://www.matter.toronto.edu/basic-content-page/about-alan,0
-Varinia,Bernales,University of Toronto,https://bernales.matter.toronto.edu,0
-Perouz,Taslakian,ServiceNow Research,https://perouz.github.io,0
-Sheng,Zha,Amazon,https://szha.ai,0
+first_name,last_name,affiliation,url,is_organizer,photo_source,photo_credit
+Timothy,Lillicrap,Google DeepMind,https://contrastiveconvergence.net/~timothylillicrap/index.php,1,,
+Siva,Reddy,Mila · McGill University · Mistral AI,https://sivareddy.in,1,,
+Denis,Therien,McGill University · ServiceNow AI Research,https://www.cs.mcgill.ca/~denis/,1,,
+Hugo,Larochelle,Mila · Adaption Labs,https://mila.quebec/en/directory/hugo-larochelle,0,,
+Neil,Lawrence,University of Cambridge,https://inverseprobability.com/biog,0,https://inverseprobability.com/assets/neil14-1600x1200.jpg,Onur Pinar
+Nicolas,Chapados,Nera Software · Polytechnique Montréal · Mila,https://chapados.ca/,0,,
+Valérie,Bécaert,ServiceNow AI Research,https://www.servicenow.com/research/author/valerie-becaert.html,0,,
+Jessica,Montgomery,University of Cambridge,https://www.ai.cam.ac.uk/team/jess-montgomery/,0,,
+Georgia,Channing,Hugging Face · University of Oxford,https://personalsite-1q8.pages.dev/,0,https://personalsite-1q8.pages.dev/assets/headshot.jpg,Migal Van As
+Simon,Anderson,"The University of the West Indies, Cave Hill",https://uwi.edu/caihr/faculty/pg-simon.php,0,,
+Diego,di Bernardo,TIGEM · University of Naples Federico II,https://www.tigem.it/research/research-faculty/di-bernardo,0,,
+Nouha,Dziri,Cohere Labs · Mila · ELLIS Institute Tübingen,https://nouhadziri.github.io/,0,https://nouhadziri.github.io/assets/img/prof_pic.jpg,Thor Radford / Radford Creative
+Tyrel,McQueen,Johns Hopkins University,https://occamy.chemistry.jhu.edu/group/boss-cv.php,0,https://www.paradim.org/sites/default/files/inline-images/Tyrel.png,
+Gašper,Beguš,"University of California, Berkeley",https://vcresearch.berkeley.edu/faculty/gasper-begus,0,https://vcresearch.berkeley.edu/sites/default/files/2025-11/Gasper%20profile.jpg,Hagit Caspi
+Chris,Pal,Polytechnique Montréal · Mila · ServiceNow AI Research,https://mila.quebec/en/directory/chris-pal,0,https://cdn.mila.quebec/sites/default/files/member/5208/portrait-of-chris-pal.png,
+Sanmi,Koyejo,Stanford University,https://cs.stanford.edu/~sanmi/,0,https://cs.stanford.edu/~sanmi/images/Koyejo-Profile.jpg,
+Alice,Oh,KAIST,https://aliceoh9.github.io/,0,https://aliceoh9.github.io/assets/IMG_7384.jpg,
+Raúl,Pérez Peláez,Mistral Discovery · IE University,https://raulppelaez.com/,0,https://raulppelaez.com/assets/img/prof_pic.jpg,
+Kirill,Neklyudov,Anthropic · Université de Montréal · Mila,https://necludov.github.io/,0,https://necludov.github.io/me.jpg,
+Anna,Goldenberg,SickKids · University of Toronto · Vector Institute,https://lmp.utoronto.ca/faculty/anna-goldenberg,0,https://lmp.utoronto.ca/sites/default/files/assets/faculty/image/Anna%20Goldenberg%20400%20x%20400.jpg,
+Francisco,Villaescusa-Navarro,Flatiron Institute · Princeton University,https://franciscovillaescusa.github.io/,0,https://s41721.pcdn.co/wp-content/uploads/2022/02/Francisco.png,
+Barbara,Engelhardt,Gladstone Institutes · Stanford University,https://gladstone.org/people/barbara-engelhardt/,0,https://gladstone.org/wp-content/uploads/2026/05/Engelhardt_Profile.png,
+Elissa,Strome,CIFAR,https://cifar.ca/bios/elissa-strome/,0,https://ised-isde.canada.ca/site/ised/sites/default/files/image/strome-elissa.jpg,
+Hana,Aliee,"Cancer Research UK Cambridge Institute, University of Cambridge",https://www.cruk.cam.ac.uk/research-groups/aliee-group/,0,https://www.cruk.cam.ac.uk/app/uploads/2025/06/Hana-Ailee.jpg,
+Laurent,Charlin,HEC Montréal · Mila,https://www.cs.toronto.edu/~lcharlin/,0,,

@@ -2,11 +2,17 @@
 
 import argparse
 import csv
-import glob
 from html import escape
 from pathlib import Path
 import re
 import unicodedata
+
+
+def filename_part(name):
+    decomposed = unicodedata.normalize("NFKD", name.casefold())
+    letters = "".join(c for c in decomposed if not unicodedata.combining(c))
+    return re.sub(r"[\W_]+", "-", letters).strip("-")
+
 
 parser = argparse.ArgumentParser(
     description="Load participant data from CSV and format as HTML."
@@ -27,7 +33,12 @@ parser.add_argument(
 )
 args = parser.parse_args()
 
-_PARTICIPANT_TEMPLATE = r'<li><a href="{url}" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" width="264" height="264" alt="{name}" src="{image_file_path}" />{name}</a>{is_organizer}({affiliation})</li>'
+_PARTICIPANT_TEMPLATE = (
+    '<li><a href="{url}" target="_blank" rel="noopener noreferrer">'
+    '<img loading="lazy" decoding="async" width="264" height="264" alt="" '
+    'src="{image_file_path}" />{name}</a>{is_organizer}'
+    '<div class="affiliations">{affiliation}</div></li>'
+)
 
 html = r'<ul class="faces">' + "\n"
 participants = []
@@ -35,39 +46,17 @@ organizers = []
 with open(args.input_file, "r") as f:
     reader = csv.DictReader(f)
 
-    # Sort by last name with organizers first.
-    sorted_rows = sorted(
-        reader, key=lambda row: (not int(row["is_organizer"]), row["last_name"].lower())
-    )
-
-    for row in sorted_rows:
-        # Normalize names to match image file names.
-        normalized_first_name = (
-            row["first_name"].lower().replace(" ", "-").replace("'", "-")
-        )
-        normalized_last_name = (
-            row["last_name"].lower().replace(" ", "-").replace("'", "-")
-        )
-
-        glob_image_files = glob.glob(
-            f"assets/participant/{normalized_first_name}_{normalized_last_name}.*"
-        )
-        if not glob_image_files:
-            # Some portrait filenames omit accents present in the CSV names.
-            filename = unicodedata.normalize(
-                "NFKD", f"{normalized_first_name}_{normalized_last_name}"
-            )
-            filename = "".join(c for c in filename if not unicodedata.combining(c))
-            glob_image_files = glob.glob(f"assets/participant/{filename}.*")
-
-        if len(glob_image_files) == 0:
+    # Keep organizers first in the combined export and preserve CSV order within each group.
+    for row in sorted(reader, key=lambda row: not int(row["is_organizer"])):
+        first = filename_part(row["first_name"])
+        last = filename_part(row["last_name"])
+        image_file_path = f"assets/participant/{first}_{last}.jpg"
+        if not Path(image_file_path).is_file():
             image_file_path = "assets/participant/default.jpg"
             print(
                 f"No image file found for {row['first_name']} {row['last_name']}. "
                 f"Using default image."
             )
-        else:
-            image_file_path = glob_image_files[0]
 
         # Mark organizers.
         if int(row["is_organizer"]):
@@ -80,7 +69,9 @@ with open(args.input_file, "r") as f:
             image_file_path=escape(image_file_path, quote=True),
             name=escape(f"{row['first_name']} {row['last_name']}", quote=True),
             is_organizer=is_organizer,
-            affiliation=escape(row["affiliation"]),
+            affiliation="<br />".join(
+                escape(part.strip()) for part in row["affiliation"].split("·")
+            ),
         )
         html += "\t" + item + "\n"
         if int(row["is_organizer"]):

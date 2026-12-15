@@ -102,9 +102,9 @@ li + li { margin-top: 12px; }
 .people li { padding: 0; margin: 0; text-align: center; font-size: 15px; color: var(--muted); line-height: 1.6; overflow-wrap: anywhere; }
 .people a { display: block; color: var(--blue); font-weight: 600; font-size: 17px; line-height: 1.5; margin-bottom: 5px; text-decoration: none; }
 .people a:hover { text-decoration: underline; }
+.affiliations { color: var(--muted); font-size: 14px; line-height: 1.5; text-wrap: balance; }
 .people img { width: 132px; height: 132px; object-fit: cover; object-position: center 30%; border-radius: 50%; margin: 0 auto 13px; }
 .organizers { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 780px; margin-inline: auto; }
-.organizers img { width: 150px; height: 150px; }
 
 .venue-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 45px; align-items: start; }
 .venue-map { margin: 0; }
@@ -180,10 +180,3 @@ footer { text-align: center; padding-block: 28px; color: var(--muted); font-size
   .session-hosts { margin-top: 5px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
-.portrait-placeholder { display: grid; place-items: center; width: 132px; height: 132px; max-width: 100%; border-radius: 50%; background: #e7edf4; color: #8a9cb0; margin: 0 auto 13px; }
-.portrait-placeholder svg { width: 48px; height: 48px; stroke: currentColor; stroke-width: 1.5; }
-.placeholder-name { display: block; color: var(--blue); font-weight: 500; font-size: 17px; margin-bottom: 5px; }
-.placeholder-affiliation { display: block; }
-@media (max-width: 950px) { .portrait-placeholder { width: 120px; height: 120px; } }
-@media (max-width: 640px) { .placeholder-name { font-size: 16px; } }
