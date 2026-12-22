@@ -1,7 +1,7 @@
 first_name,last_name,affiliation,url,is_organizer,photo_source,photo_credit
 Timothy,Lillicrap,Google DeepMind,https://contrastiveconvergence.net/~timothylillicrap/index.php,1,,
 Siva,Reddy,Mila · McGill University · Mistral AI,https://sivareddy.in,1,,
-Denis,Therien,McGill University · ServiceNow AI Research,https://www.cs.mcgill.ca/~denis/,1,,
+Denis,Therien,McGill University,https://www.cs.mcgill.ca/~denis/,1,,
 Hugo,Larochelle,Mila · Adaption Labs,https://mila.quebec/en/directory/hugo-larochelle,0,,
 Neil,Lawrence,University of Cambridge,https://inverseprobability.com/biog,0,https://inverseprobability.com/assets/neil14-1600x1200.jpg,Onur Pinar
 Nicolas,Chapados,Nera Software · Polytechnique Montréal · Mila,https://chapados.ca/,0,,
@@ -24,3 +24,6 @@ Barbara,Engelhardt,Gladstone Institutes · Stanford University,https://gladstone
 Elissa,Strome,CIFAR,https://cifar.ca/bios/elissa-strome/,0,https://ised-isde.canada.ca/site/ised/sites/default/files/image/strome-elissa.jpg,
 Hana,Aliee,"Cancer Research UK Cambridge Institute, University of Cambridge",https://www.cruk.cam.ac.uk/research-groups/aliee-group/,0,https://www.cruk.cam.ac.uk/app/uploads/2025/06/Hana-Ailee.jpg,
 Laurent,Charlin,HEC Montréal · Mila,https://www.cs.toronto.edu/~lcharlin/,0,,
+Maurizio,Fiusco,TIGEM,https://sites.google.com/view/mauriziofiusco,0,https://dibernardo.tigem.it/lab-members,
+Courtney,Paquette,"Mathematics and Statistics, McGill University",https://www.mcgill.ca/mathstat/courtney-paquette,0,https://cdn.mila.quebec/sites/default/files/styles/member_full/public/member/5210/portrait-of-courtney-paquette.jpeg.webp?itok=17m4rmT_,
+Elliot,Paquette,"Mathematics and Statistics, McGill University",https://www.mcgill.ca/mathstat/elliot-paquette,0,https://cdn.mila.quebec/sites/default/files/styles/member_full/public/member/11659/portrait-of-elliot-paquette.jpeg.webp?itok=-NOrJzOe,
